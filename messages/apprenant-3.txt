@@ -1,0 +1,3 @@
+Bonjour, je suis Apprenant 3.
+Conseil : git pull d'abord.
+Apprenant 1 : d'accord.
