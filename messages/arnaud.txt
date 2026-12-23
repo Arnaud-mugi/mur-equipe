@@ -1,1 +1,2 @@
 Bonjour, je suis Apprenant 3.
+Conseil : git pull d'abord.
