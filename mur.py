@@ -6,4 +6,4 @@ for f in fichiers:
     for ligne in f.read_text(encoding="utf-8").splitlines():
         print(f.stem, ":", ligne)
 
-print(len(fichiers), "messages")
+print(sum(len(f.read_text(encoding="utf-8").splitlines()) for f in fichiers), "messages")
