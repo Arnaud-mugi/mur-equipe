@@ -1,2 +1,0 @@
-Bonjour, je suis l'apprenant 2.
-Conseil : git status avant tout.
